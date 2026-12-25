@@ -18,6 +18,7 @@ Creator of **SHERA_KA_SYSTEM** and builder of free, open-source tools in Hindi +
 | **CreatorMetrics** | Offline creator analytics dashboard | [Open](https://bhavishyarajputt83-web.github.io/creatormetrics/) |
 | **PulseBoard** | Uptime & incident status board in the browser | [Open](https://bhavishyarajputt83-web.github.io/pulseboard/) |
 | **DataLens** | In-browser CSV explorer — statistics, charts, correlation | [Open](https://bhavishyarajputt83-web.github.io/datalens/) |
+| **DesignGyaan** | Design intelligence database — 379 styles, palettes, fonts, charts, UX rules + recommender | [Open](https://bhavishyarajputt83-web.github.io/designgyaan/) |
 
 ## 🛠️ What I build
 
