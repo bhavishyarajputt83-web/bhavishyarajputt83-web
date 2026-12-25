@@ -1,16 +1,33 @@
-## Hi there 👋
+# Bhavishya Rajput
 
-<!--
-**bhavishyarajputt83-web/bhavishyarajputt83-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creator of **SHERA_KA_SYSTEM** and builder of free, open-source tools in Hindi + English — science simulations, 3D explorers, and creator utilities that run entirely in the browser. No sign-up, no tracking, data stays on your device.
 
-Here are some ideas to get you started:
+## 🚀 Live projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Live |
+|---|---|---|
+| **Mars Biodome** | Can trees maintain oxygen in a sealed Mars dome? Bilingual A/B simulation with MOXIE, Biosphere 2 and NASA evidence | [Open](https://bhavishyarajputt83-web.github.io/mars-biodome/) |
+| **MOXIE Lab** | Interactive 3D exploded model + simulation of a Mars CO₂-to-O₂ machine | [Open](https://bhavishyarajputt83-web.github.io/moxie-lab/) |
+| **Antariksh3D** | 3D solar system explorer — Hindi + English, interactive planets | [Open](https://bhavishyarajputt83-web.github.io/antariksh3d/) |
+| **Anu3D** | 3D molecule viewer — Hindi + English chemistry for students | [Open](https://bhavishyarajputt83-web.github.io/anu3d/) |
+| **VigyanLab** | Interactive periodic table (118 elements) + science quiz in Hindi + English | [Open](https://bhavishyarajputt83-web.github.io/vigyanlab/) |
+| **ReelGrade** | Grade your Reel with real analytics — rates, letter grade, suggestions | [Open](https://bhavishyarajputt83-web.github.io/reelgrade/) |
+| **PromptVault** | 40 AI prompt templates with character-consistency locks | [Open](https://bhavishyarajputt83-web.github.io/promptvault/) |
+| **StoryboardAI** | Storyboard planner for AI video creators | [Open](https://bhavishyarajputt83-web.github.io/storyboardai/) |
+| **SubtitleStudio** | Hindi/Hinglish/English subtitle editor — SRT/VTT | [Open](https://bhavishyarajputt83-web.github.io/subtitlestudio/) |
+| **CreatorMetrics** | Offline creator analytics dashboard | [Open](https://bhavishyarajputt83-web.github.io/creatormetrics/) |
+| **PulseBoard** | Uptime & incident status board in the browser | [Open](https://bhavishyarajputt83-web.github.io/pulseboard/) |
+| **DataLens** | In-browser CSV explorer — statistics, charts, correlation | [Open](https://bhavishyarajputt83-web.github.io/datalens/) |
+
+## 🛠️ What I build
+
+- **Science in Hindi** — Mars life-support simulations, 3D space & chemistry, periodic table
+- **Creator tools** — Reel analytics, prompt libraries, storyboards, subtitles
+- **Privacy-first web apps** — everything runs locally in your browser
+
+Every project is MIT-licensed, tested, and open for issues and pull requests. Feedback in Hindi or English is welcome.
+
+## 📺 Also
+
+- Instagram: [@shera_ka_system](https://www.instagram.com/shera_ka_system/)
+- Website: [SHERA_KA_SYSTEM](https://bhavishyarajputt83-web.github.io/sherakasystem.github.io/)
