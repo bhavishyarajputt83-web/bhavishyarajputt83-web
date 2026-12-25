@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Bhavishya Rajput — Hindi and English open-source science and creator tools">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#12233f"/><stop offset="1" stop-color="#0d2b26"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx=".18" cy=".2" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx=".85" cy=".15" r=".5"><stop offset="0" stop-color="#a78bfa" stop-opacity=".5"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow3" cx=".7" cy=".95" r=".55"><stop offset="0" stop-color="#34d399" stop-opacity=".45"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#a5f3fc"/><stop offset="1" stop-color="#6ee7b7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#glow1)"/><rect width="1200" height="420" fill="url(#glow2)"/><rect width="1200" height="420" fill="url(#glow3)"/>
+  <g fill="#ffffff" opacity=".8">
+    <circle cx="90" cy="60" r="2"/><circle cx="210" cy="120" r="1.6"/><circle cx="420" cy="50" r="2"/><circle cx="640" cy="90" r="1.5"/><circle cx="820" cy="45" r="2"/><circle cx="1010" cy="110" r="1.7"/><circle cx="1120" cy="60" r="2"/><circle cx="540" cy="150" r="1.4"/><circle cx="960" cy="180" r="1.4"/><circle cx="150" cy="330" r="1.6"/><circle cx="1080" cy="330" r="1.8"/>
+  </g>
+  <!-- Mars dome motif -->
+  <g transform="translate(905,205)">
+    <path d="M-150 105 A150 150 0 0 1 150 105" fill="#7dd3fc" opacity=".14" stroke="#7dd3fc" stroke-width="3"/>
+    <path d="M-105 105 A150 150 0 0 1 105 -38" fill="none" stroke="#7dd3fc" stroke-width="1.6" opacity=".6"/>
+    <path d="M-55 105 A150 150 0 0 1 55 -82" fill="none" stroke="#7dd3fc" stroke-width="1.4" opacity=".5"/>
+    <ellipse cx="0" cy="108" rx="185" ry="20" fill="#b45309" opacity=".85"/>
+    <ellipse cx="0" cy="103" rx="185" ry="18" fill="#d97706"/>
+    <g><rect x="-72" y="52" width="10" height="48" rx="4" fill="#78350f"/><circle cx="-67" cy="38" r="34" fill="#16a34a"/><circle cx="-88" cy="55" r="22" fill="#22c55e"/><circle cx="-46" cy="55" r="22" fill="#15803d"/></g>
+    <g><rect x="18" y="62" width="8" height="38" rx="4" fill="#78350f"/><circle cx="22" cy="50" r="26" fill="#22c55e"/><circle cx="4" cy="64" r="16" fill="#16a34a"/></g>
+    <circle cx="105" cy="72" r="17" fill="#164e63" stroke="#22d3ee" stroke-width="3"/><circle cx="99" cy="66" r="4" fill="#a5f3fc"/><circle cx="112" cy="78" r="3" fill="#a5f3fc"/>
+    <text x="0" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#fde68a">MARS · O₂ · SCIENCE</text>
+  </g>
+  <text x="64" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="5" fill="#67e8f9">OPEN SOURCE · HINDI + ENGLISH</text>
+  <text x="60" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="900" fill="url(#name)">Bhavishya Rajput</text>
+  <text x="64" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#e2e8f0">Science simulations · 3D explorers · Creator tools</text>
+  <text x="64" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#cbd5e1">Free in your browser. No sign-up. Your data stays with you.</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">
+    <rect x="64" y="306" width="196" height="46" rx="23" fill="#0e7490"/><text x="162" y="337" text-anchor="middle" fill="#ffffff">13 LIVE APPS</text>
+    <rect x="278" y="306" width="176" height="46" rx="23" fill="#065f46"/><text x="366" y="337" text-anchor="middle" fill="#ffffff">MIT LICENSE</text>
+    <rect x="472" y="306" width="206" height="46" rx="23" fill="#5b21b6"/><text x="575" y="337" text-anchor="middle" fill="#ffffff">TESTED · TYPED</text>
+  </g>
+</svg>
